@@ -1,0 +1,8 @@
+{
+  "name": "HeavenzFire Omni-Substrate Node",
+  "description": "A high-frequency synchronization interface for the HeavenzFire Legion, architecting the tri-fold resonance lattice and actuating the Tesla Constant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
